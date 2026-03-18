@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0f0f11;
+  --foreground: #e4e4e7;
+  --card: #18181b;
+  --border: #27272a;
+  --accent: #14b8a6;
+  --accent-muted: rgba(20, 184, 166, 0.15);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Report section styling */
+.report-section {
+  @apply border-l-2 border-accent/50 pl-4;
+}
+
+.report-section h3 {
+  @apply text-accent font-semibold uppercase tracking-wider text-sm mb-2;
+}
